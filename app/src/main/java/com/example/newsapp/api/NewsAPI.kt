@@ -16,7 +16,7 @@ interface NewsAPI {
         pageNumber: Int = 1,
         @Query("apiKey")
         apiKey: String = API_KEY
-    ): Response<NewsResponse>
+    ): Response<NewsResponse> // Convert JSON to Kotlin Object
 
     @GET("v2/everything")
     suspend fun searchForNews(
